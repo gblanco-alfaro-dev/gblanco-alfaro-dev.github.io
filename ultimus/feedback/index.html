@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-en="Ultimus: feedback" data-es="Ultimus: comentarios">Ultimus: feedback</title>
+  <script>
+    // The game's Feedback button opens this page with the details of that install
+    // (?v=&edition=&os=&lang=). Paste the form's address here and visitors go straight
+    // to it; its hidden fields have the same names. While it is empty, the page
+    // offers an email instead.
+    var FORM_URL = "https://tally.so/r/OQLZMp";
+    if (FORM_URL) location.replace(FORM_URL + location.search);
+  </script>
+  <script src="/lang.js"></script>
+  <link rel="icon" href="/ultimus/img/icon-64.png" type="image/png">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/ultimus/theme.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/ultimus/"><img src="/ultimus/img/icon-64.png" width="64" height="64" alt="">Ultimus</a>
+      <div class="header-links">
+        <nav aria-label="Ultimus">
+          <a href="/ultimus/"><span lang="en">Overview</span><span lang="es">Inicio</span></a>
+          <a href="/ultimus/privacy.html"><span lang="en">Privacy Policy</span><span lang="es">Privacidad</span></a>
+          <a href="/ultimus/eula.html"><span lang="en">License</span><span lang="es">Licencia</span></a>
+          <a href="/"><span lang="en">All projects</span><span lang="es">Todos los proyectos</span></a>
+        </nav>
+        <div class="languages" role="group" aria-label="Language / Idioma">
+          <button type="button" data-set-lang="en">EN</button>
+          <button type="button" data-set-lang="es">ES</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="panel document notice">
+      <div lang="en">
+        <h1>Send feedback</h1>
+        <p>Found a bug or have an idea? Write to us. For a bug, say what you were doing and what happened, and attach the game's log file if you can.</p>
+        <p class="actions"><a class="button" data-mail href="mailto:gblanco.alfaro.dev@gmail.com">Write an email</a></p>
+      </div>
+
+      <div lang="es">
+        <h1>Enviar comentarios</h1>
+        <p>¿Encontraste un error o tienes una idea? Escríbenos. Si es un error, cuenta qué estabas haciendo y qué pasó, y adjunta el archivo de registro del juego si puedes.</p>
+        <p class="actions"><a class="button" data-mail href="mailto:gblanco.alfaro.dev@gmail.com">Escribir un correo</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><span lang="en">Contact</span><span lang="es">Contacto</span>: <a href="mailto:gblanco.alfaro.dev@gmail.com">gblanco.alfaro.dev@gmail.com</a></div>
+  </footer>
+  <script>
+    // Puts the details from the address into the email, where the player can see them.
+    (function () {
+      var details = [];
+      new URLSearchParams(location.search).forEach(function (value, key) {
+        if (["v", "edition", "os", "lang"].indexOf(key) !== -1) details.push(key + ": " + value);
+      });
+      if (!details.length) return;
+
+      var query = "?subject=" + encodeURIComponent("Ultimus feedback") +
+        "&body=" + encodeURIComponent("\n\n---\n" + details.join("\n"));
+      document.querySelectorAll("[data-mail]").forEach(function (link) {
+        link.href += query;
+      });
+    })();
+  </script>
+</body>
+</html>
