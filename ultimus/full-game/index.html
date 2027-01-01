@@ -3,18 +3,53 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ultimus, the full game</title>
+  <title data-en="Ultimus, the full game" data-es="Ultimus, el juego completo">Ultimus, the full game</title>
+  <script src="/lang.js"></script>
+  <link rel="icon" href="/ultimus/img/icon-64.png" type="image/png">
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/ultimus/theme.css">
 </head>
 <body>
-  <nav><a href="/ultimus/">Ultimus</a></nav>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/ultimus/"><img src="/ultimus/img/icon-64.png" width="64" height="64" alt="">Ultimus</a>
+      <div class="header-links">
+        <nav aria-label="Ultimus">
+          <a href="/ultimus/"><span lang="en">Overview</span><span lang="es">Inicio</span></a>
+          <a href="/ultimus/privacy.html"><span lang="en">Privacy Policy</span><span lang="es">Privacidad</span></a>
+          <a href="/ultimus/eula.html"><span lang="en">License</span><span lang="es">Licencia</span></a>
+          <a href="/"><span lang="en">All projects</span><span lang="es">Todos los proyectos</span></a>
+        </nav>
+        <div class="languages" role="group" aria-label="Language / Idioma">
+          <button type="button" data-set-lang="en">EN</button>
+          <button type="button" data-set-lang="es">ES</button>
+        </div>
+      </div>
+    </div>
+  </header>
 
-  <h1>The full game is coming soon</h1>
-  <p>It adds hosting online and local network rooms for your friends, and more card skins to earn.</p>
-  <p>Your progress in the desktop demo carries over to the full game on the same computer.</p>
+  <main class="wrap">
+    <div class="panel document notice">
+      <img src="/ultimus/img/cover.jpg" width="960" height="540" alt="">
 
-  <p lang="es">El juego completo llegará pronto: podrás crear salas para tus amigos y desbloquear más diseños de cartas. Tu progreso en la demo de escritorio se conserva.</p>
+      <div lang="en">
+        <h1>The full game is coming soon</h1>
+        <p>It adds hosting online and local network rooms for your friends, and more card skins to earn.</p>
+        <p>Your progress in the desktop demo carries over to the full game on the same computer.</p>
+        <p class="actions"><a class="button" href="/ultimus/">About Ultimus</a></p>
+      </div>
 
-  <footer>Contact: <a href="mailto:gblanco.alfaro.dev@gmail.com">gblanco.alfaro.dev@gmail.com</a></footer>
+      <div lang="es">
+        <h1>El juego completo llegará pronto</h1>
+        <p>Podrás crear salas en línea y en red local para tus amigos, y desbloquear más diseños de cartas.</p>
+        <p>Tu progreso en la demo de escritorio se conserva en el juego completo en el mismo equipo.</p>
+        <p class="actions"><a class="button" href="/ultimus/">Sobre Ultimus</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><span lang="en">Contact</span><span lang="es">Contacto</span>: <a href="mailto:gblanco.alfaro.dev@gmail.com">gblanco.alfaro.dev@gmail.com</a></div>
+  </footer>
 </body>
 </html>

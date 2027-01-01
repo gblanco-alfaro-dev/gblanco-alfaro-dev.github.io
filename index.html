@@ -3,13 +3,61 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Games and projects</title>
+  <title data-en="Gustavo Blanco Alfaro: Games and projects" data-es="Gustavo Blanco Alfaro: Juegos y proyectos">Gustavo Blanco Alfaro: Games and projects</title>
+  <script src="/lang.js"></script>
+  <meta name="description" content="Documentation and links for the games and projects of Gustavo Blanco Alfaro.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <h1>Games and projects</h1>
-  <ul>
-    <li><a href="/ultimus/">Ultimus</a>: a family-friendly card game.</li>
-  </ul>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">Gustavo Blanco Alfaro</a>
+      <div class="header-links">
+        <nav aria-label="Links" data-en-aria-label="Links" data-es-aria-label="Enlaces">
+          <a href="https://github.com/gblanco-alfaro-dev">GitHub</a>
+          <a href="mailto:gblanco.alfaro.dev@gmail.com"><span lang="en">Contact</span><span lang="es">Contacto</span></a>
+        </nav>
+        <div class="languages" role="group" aria-label="Language / Idioma">
+          <button type="button" data-set-lang="en">EN</button>
+          <button type="button" data-set-lang="es">ES</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1><span lang="en">Games and projects</span><span lang="es">Juegos y proyectos</span></h1>
+    <p class="lead"><span lang="en">Documentation and links for the things I build, all in one place.</span><span lang="es">Documentación y enlaces de lo que creo, todo en un solo lugar.</span></p>
+
+    <section class="section" aria-labelledby="projects">
+      <h2 id="projects" class="visually-hidden"><span lang="en">Projects</span><span lang="es">Proyectos</span></h2>
+
+      <!-- One <article class="project"> per project -->
+      <article class="project">
+        <a class="project-cover" href="/ultimus/" tabindex="-1" aria-hidden="true">
+          <img src="/ultimus/img/cover.jpg" width="960" height="540" alt="">
+        </a>
+        <div class="project-body">
+          <ul class="tags">
+            <li><span lang="en">Game</span><span lang="es">Juego</span></li>
+            <li><span lang="en">Card game</span><span lang="es">Juego de cartas</span></li>
+            <li><span lang="en">2 to 4 players</span><span lang="es">De 2 a 4 jugadores</span></li>
+          </ul>
+          <h3>Ultimus</h3>
+          <p><span lang="en">A family-friendly card game. Get rid of all your cards before the others do.</span><span lang="es">Un juego de cartas para toda la familia. Quédate sin cartas antes que los demás.</span></p>
+          <p class="actions">
+            <a class="button" href="/ultimus/"><span lang="en">View project</span><span lang="es">Ver proyecto</span></a>
+            <a href="/ultimus/privacy.html"><span lang="en">Privacy Policy</span><span lang="es">Política de privacidad</span></a>
+            <a href="/ultimus/eula.html"><span lang="en">License</span><span lang="es">Licencia</span></a>
+          </p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><span lang="en">Contact</span><span lang="es">Contacto</span>: <a href="mailto:gblanco.alfaro.dev@gmail.com">gblanco.alfaro.dev@gmail.com</a></div>
+  </footer>
 </body>
 </html>

@@ -3,20 +3,144 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ultimus</title>
+  <title data-en="Ultimus" data-es="Ultimus">Ultimus</title>
+  <script src="/lang.js"></script>
+  <meta name="description" content="A family-friendly card game for 2 to 4 players. Get rid of all your cards before the others do.">
+  <meta property="og:title" content="Ultimus">
+  <meta property="og:description" content="A family-friendly card game for 2 to 4 players.">
+  <meta property="og:image" content="https://gblanco-alfaro-dev.github.io/ultimus/img/cover.jpg">
+  <link rel="icon" href="/ultimus/img/icon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="/ultimus/img/icon-180.png">
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/ultimus/theme.css">
 </head>
 <body>
-  <nav><a href="/">All games and projects</a></nav>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/ultimus/"><img src="/ultimus/img/icon-64.png" width="64" height="64" alt="">Ultimus</a>
+      <div class="header-links">
+        <nav aria-label="Ultimus">
+          <a href="/ultimus/" aria-current="page"><span lang="en">Overview</span><span lang="es">Inicio</span></a>
+          <a href="/ultimus/privacy.html"><span lang="en">Privacy Policy</span><span lang="es">Privacidad</span></a>
+          <a href="/ultimus/eula.html"><span lang="en">License</span><span lang="es">Licencia</span></a>
+          <a href="/"><span lang="en">All projects</span><span lang="es">Todos los proyectos</span></a>
+        </nav>
+        <div class="languages" role="group" aria-label="Language / Idioma">
+          <button type="button" data-set-lang="en">EN</button>
+          <button type="button" data-set-lang="es">ES</button>
+        </div>
+      </div>
+    </div>
+  </header>
 
-  <h1>Ultimus</h1>
-  <p>A family-friendly card game for 2 to 4 players. Get rid of all your cards before the others do.</p>
+  <main class="wrap">
+    <div class="hero">
+      <h1 class="visually-hidden">Ultimus</h1>
+      <picture>
+        <source media="(min-width: 48rem)" srcset="/ultimus/img/cover-wide.jpg" width="1680" height="720">
+        <img src="/ultimus/img/cover.jpg" width="960" height="540" alt="Ultimus cover art: the game's name surrounded by playing cards" data-en-alt="Ultimus cover art: the game's name surrounded by playing cards" data-es-alt="Portada de Ultimus: el nombre del juego rodeado de cartas">
+      </picture>
+      <ul class="tags">
+        <li><span lang="en">2 to 4 players</span><span lang="es">De 2 a 4 jugadores</span></li>
+        <li><span lang="en">English and Spanish</span><span lang="es">Inglés y español</span></li>
+        <li><span lang="en">Full game coming soon</span><span lang="es">Juego completo próximamente</span></li>
+      </ul>
+      <p class="lead"><span lang="en">A family-friendly card game. Get rid of all your cards before the others do.</span><span lang="es">Un juego de cartas para toda la familia. Quédate sin cartas antes que los demás.</span></p>
+      <p class="actions">
+        <a class="button" href="/ultimus/full-game/"><span lang="en">About the full game</span><span lang="es">Sobre el juego completo</span></a>
+        <a href="#how-to-play"><span lang="en">How to play</span><span lang="es">Cómo jugar</span></a>
+      </p>
+    </div>
 
-  <ul>
-    <li><a href="privacy.html">Privacy Policy</a></li>
-    <li><a href="eula.html">End User License Agreement</a></li>
-  </ul>
+    <section class="section" aria-labelledby="features">
+      <h2 id="features"><span lang="en">Features</span><span lang="es">Características</span></h2>
+      <div class="grid">
+        <div class="panel">
+          <h3><span lang="en">Play against bots</span><span lang="es">Juega contra bots</span></h3>
+          <p><span lang="en">Matches with 1 to 3 computer opponents, and a tutorial for your first game.</span><span lang="es">Partidas contra 1 a 3 bots, y un tutorial para tu primera partida.</span></p>
+        </div>
+        <div class="panel">
+          <h3><span lang="en">Local network</span><span lang="es">Red local</span></h3>
+          <p><span lang="en">Rooms on your own network, found automatically or joined by IP address, with rejoin and rematch.</span><span lang="es">Salas en tu propia red: aparecen solas o te unes con la dirección IP. Puedes volver a la partida y pedir revancha.</span></p>
+        </div>
+        <div class="panel">
+          <h3><span lang="en">Internet rooms</span><span lang="es">Salas por internet</span></h3>
+          <p><span lang="en">Private rooms you share with a 6-character code and an optional password.</span><span lang="es">Salas privadas que compartes con un código de 6 caracteres y una contraseña opcional.</span></p>
+        </div>
+        <div class="panel">
+          <h3><span lang="en">Make it yours</span><span lang="es">A tu gusto</span></h3>
+          <p><span lang="en">Card skins you unlock with achievements, and four table colors.</span><span lang="es">Diseños de cartas que desbloqueas con logros, y cuatro colores de tapete.</span></p>
+        </div>
+        <div class="panel">
+          <h3><span lang="en">Mouse, keyboard or gamepad</span><span lang="es">Ratón, teclado o mando</span></h3>
+          <p><span lang="en">Play the way you like, with audio, display and animation speed options.</span><span lang="es">Juega como prefieras, con opciones de audio, pantalla y velocidad de animación.</span></p>
+        </div>
+        <div class="panel">
+          <h3><span lang="en">Demo and full game</span><span lang="es">Demo y juego completo</span></h3>
+          <p><span lang="en">The demo can join rooms. Hosting them and more card skins are part of the <a href="/ultimus/full-game/">full game</a>.</span><span lang="es">Con la demo puedes unirte a salas. Crearlas y tener más diseños de cartas es parte del <a href="/ultimus/full-game/">juego completo</a>.</span></p>
+        </div>
+      </div>
+    </section>
 
-  <footer>Contact: <a href="mailto:gblanco.alfaro.dev@gmail.com">gblanco.alfaro.dev@gmail.com</a></footer>
+    <section class="section" aria-labelledby="how-to-play">
+      <h2 id="how-to-play"><span lang="en">How to play</span><span lang="es">Cómo jugar</span></h2>
+      <ol class="rules">
+        <li class="panel"><span lang="en">Start by choosing 3 of your cards to lay face-up, for later.</span><span lang="es">Empieza eligiendo 3 de tus cartas y ponlas boca arriba, para después.</span></li>
+        <li class="panel"><span lang="en">Play cards equal to or higher than the top of the pile. Cards of the same value can go down together.</span><span lang="es">Juega cartas iguales o más altas que la de arriba de la pila. Las del mismo valor pueden ir juntas.</span></li>
+        <li class="panel"><span lang="en">A 2 can go on anything and resets the pile. A 10 can too: it burns the pile and you play again. Four of a kind burns it too.</span><span lang="es">Un 2 va sobre cualquier carta y reinicia la pila. Un 10 también: quema la pila y juegas otra vez. Cuatro iguales también la queman.</span></li>
+        <li class="panel"><span lang="en">Can't play? Pick up the pile.</span><span lang="es">¿No puedes jugar? Recoge la pila.</span></li>
+        <li class="panel"><span lang="en">With your hand empty, play your face-up cards, then your face-down cards without looking.</span><span lang="es">Sin cartas en la mano, juega las de boca arriba y luego las de boca abajo, sin verlas.</span></li>
+        <li class="panel"><span lang="en">The last player holding cards is the Ultimus.</span><span lang="es">Quien se quede al final con cartas es el Ultimus.</span></li>
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="screenshots">
+      <h2 id="screenshots"><span lang="en">Screenshots</span><span lang="es">Capturas</span></h2>
+      <div class="grid gallery">
+        <figure>
+          <a href="/ultimus/img/table.jpg"><img src="/ultimus/img/table.jpg" width="1280" height="720" loading="lazy" alt="A four-player match on the green table" data-en-alt="A four-player match on the green table" data-es-alt="Una partida de cuatro jugadores en el tapete verde"></a>
+          <figcaption><span lang="en">A four-player match</span><span lang="es">Una partida de cuatro jugadores</span></figcaption>
+        </figure>
+        <figure>
+          <a href="/ultimus/img/menu.jpg"><img src="/ultimus/img/menu.jpg" width="1280" height="720" loading="lazy" alt="Main menu with the win streak and the play, tutorial and multiplayer buttons" data-en-alt="Main menu with the win streak and the play, tutorial and multiplayer buttons" data-es-alt="Menú principal con la racha de victorias y los botones para jugar, el tutorial y el multijugador"></a>
+          <figcaption><span lang="en">Main menu</span><span lang="es">Menú principal</span></figcaption>
+        </figure>
+        <figure>
+          <a href="/ultimus/img/results.jpg"><img src="/ultimus/img/results.jpg" width="1280" height="720" loading="lazy" alt="Results screen ranking the four players" data-en-alt="Results screen ranking the four players" data-es-alt="Pantalla de resultados con la posición de los cuatro jugadores"></a>
+          <figcaption><span lang="en">Game results</span><span lang="es">Resultados</span></figcaption>
+        </figure>
+        <figure>
+          <a href="/ultimus/img/achievements.jpg"><img src="/ultimus/img/achievements.jpg" width="1280" height="720" loading="lazy" alt="Achievements list, with unlocked and locked entries" data-en-alt="Achievements list, with unlocked and locked entries" data-es-alt="Lista de logros, desbloqueados y bloqueados"></a>
+          <figcaption><span lang="en">Achievements</span><span lang="es">Logros</span></figcaption>
+        </figure>
+        <figure>
+          <a href="/ultimus/img/skins.jpg"><img src="/ultimus/img/skins.jpg" width="1280" height="720" loading="lazy" alt="The fourteen card skins side by side" data-en-alt="The fourteen card skins side by side" data-es-alt="Los catorce diseños de cartas"></a>
+          <figcaption><span lang="en">Card skins</span><span lang="es">Diseños de cartas</span></figcaption>
+        </figure>
+        <figure>
+          <a href="/ultimus/img/felts.jpg"><img src="/ultimus/img/felts.jpg" width="1280" height="720" loading="lazy" alt="Green, blue, red and charcoal table colors" data-en-alt="Green, blue, red and charcoal table colors" data-es-alt="Colores de tapete: verde, azul, rojo y carbón"></a>
+          <figcaption><span lang="en">Table colors</span><span lang="es">Colores de tapete</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="documents">
+      <h2 id="documents"><span lang="en">Documents</span><span lang="es">Documentos</span></h2>
+      <div class="grid">
+        <div class="panel">
+          <h3><a href="/ultimus/privacy.html"><span lang="en">Privacy Policy</span><span lang="es">Política de privacidad</span></a></h3>
+          <p><span lang="en">What stays on your device, and what is shared when you play with others.</span><span lang="es">Qué se queda en tu dispositivo y qué se comparte al jugar con otros. En inglés.</span></p>
+        </div>
+        <div class="panel">
+          <h3><a href="/ultimus/eula.html"><span lang="en">End User License Agreement</span><span lang="es">Acuerdo de licencia de usuario final</span></a></h3>
+          <p><span lang="en">The terms for installing and playing the game.</span><span lang="es">Las condiciones para instalar y jugar. En inglés.</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap"><span lang="en">Contact</span><span lang="es">Contacto</span>: <a href="mailto:gblanco.alfaro.dev@gmail.com">gblanco.alfaro.dev@gmail.com</a></div>
+  </footer>
 </body>
 </html>

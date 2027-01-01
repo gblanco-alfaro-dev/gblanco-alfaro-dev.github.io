@@ -1,0 +1,88 @@
+/* Ultimus: the game's felt table and gold. Loaded after /style.css. */
+:root {
+  --background: #f4f0e6;
+  --surface: #fdfbf5;
+  --text: #1c2a23;
+  --muted: #526259;
+  --border: #ddd5c0;
+  --accent: #7a5600;
+  --accent-hover: #5c4100;
+
+  --header-background: #0d221c;
+  --header-text: #f3ecdc;
+  --header-muted: #b9c8bf;
+  --header-active: #f2c14e;
+  --header-border: #24433a;
+
+  --font-heading: Merriweather, Georgia, "Times New Roman", serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f1d18;
+    --surface: #162a22;
+    --text: #f3ecdc;
+    --muted: #a9b9af;
+    --border: #2d483c;
+    --accent: #f2c14e;
+    --accent-hover: #ffd775;
+
+    --header-background: #0a1915;
+    --header-border: #24433a;
+  }
+}
+
+/* The game's main button: gold with a darker lower edge, in both color schemes */
+.button {
+  background: #f2c14e;
+  color: #1c2a23;
+  box-shadow: 0 3px 0 #b8881f;
+}
+.button:hover { background: #ffd775; color: #1c2a23; }
+
+.hero { text-align: center; }
+.hero picture img {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.hero .lead { margin: 1.75rem auto 1.25rem; }
+.hero .tags, .hero .actions { justify-content: center; }
+.hero .tags { margin-top: 1.5rem; }
+.hero .tags + .lead { margin-top: 0; }
+
+.section > h2 { font-size: 1.6rem; }
+.panel h3 { color: var(--accent); }
+
+.rules {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: rule;
+}
+.rules li { counter-increment: rule; }
+.rules li::before {
+  content: counter(rule);
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--accent);
+  font: 700 1.75rem/1 var(--font-heading);
+}
+
+.gallery figure { margin: 0; }
+.gallery img {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.gallery a { display: block; border-radius: var(--radius); }
+.gallery figcaption { margin-top: 0.5rem; color: var(--muted); font-size: 0.9rem; }
+
+.notice { text-align: center; }
+.notice img { width: 100%; margin-bottom: 1.75rem; border-radius: 0.5rem; }
+.notice .actions { justify-content: center; margin-top: 1.5rem; }
+/* The one page that shows both languages without JavaScript */
+html:not([data-lang]) .notice [lang="es"] { display: block !important; margin-top: 2.5rem; }
